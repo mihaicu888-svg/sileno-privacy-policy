@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sileno Privacy Policy</title>
+  <style>
+    body {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+      color: #222;
+    }
+    h1, h2 {
+      color: #111;
+    }
+    h1 {
+      margin-bottom: 0;
+    }
+    .updated {
+      color: #666;
+      margin-bottom: 30px;
+    }
+    section {
+      margin-bottom: 30px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      margin-top: 50px;
+      color: #666;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+<h1>Privacy Policy for Sileno</h1>
+<p class="updated">Last updated: June 10, 2026</p>
+<p>
+Sileno is an offline-first note-taking application designed to help users
+create and manage notes, to-dos, lists, and sketches directly on their devices.
+</p>
+<section>
+  <h2>Data We Do Not Collect</h2>
+  <p>
+  Sileno does not require user accounts and does not collect personal
+  information on behalf of the developer.
+  </p>
+  <p>
+  Content created within the app, including notes, lists, to-dos, drawings,
+  and categories, is stored locally on the user's device and is never
+  transmitted to the developer.
+  </p>
+</section>
+<section>
+  <h2>Data Storage</h2>
+  <p>
+  Sileno is designed to work primarily offline.
+  </p>
+  <ul>
+    <li>Notes are stored locally on the device.</li>
+    <li>To-dos and lists are stored locally on the device.</li>
+    <li>Sketches and drawings are stored locally on the device.</li>
+    <li>No Sileno cloud service is used to store user content.</li>
+  </ul>
+  <p>
+  Sileno does not provide automatic cloud synchronization.
+  </p>
+</section>
+<section>
+  <h2>Biometric Authentication</h2>
+  <p>
+  Sileno may use biometric authentication and/or device credentials
+  (such as PIN, pattern, or password) to help restrict access to the app.
+  </p>
+  <p>
+  Biometric information is handled entirely by the operating system and is not
+  collected, stored, or transmitted by Sileno.
+  </p>
+</section>
+<section>
+  <h2>Backups</h2>
+  <p>
+  Sileno allows users to export backups manually.
+  </p>
+  <ul>
+    <li>Backups may be exported as readable JSON files.</li>
+    <li>Users may optionally create password-protected backup files.</li>
+  </ul>
+  <p>
+  Users are responsible for protecting exported files and any third-party
+  services used to store, transfer, or share those files.
+  </p>
+</section>
+<section>
+  <h2>In-App Purchases</h2>
+  <p>
+  Sileno offers an optional one-time purchase that unlocks additional features
+  and removes certain free-version usage limits.
+  </p>
+  <p>
+  Purchases are processed by Google Play. Sileno does not receive or store
+  payment card information.
+  </p>
+</section>
+<section>
+  <h2>Data Sharing</h2>
+  <p>
+  Sileno does not sell or rent user data.
+  </p>
+  <p>
+  User content is not shared with third parties unless the user explicitly
+  chooses to export or share content using the device's built-in sharing
+  features.
+  </p>
+</section>
+<section>
+  <h2>Security</h2>
+  <p>
+  Sileno includes optional app-lock functionality and optional
+  password-protected backup exports.
+  </p>
+  <p>
+  While these features can help protect access to content, data stored locally
+  on the device is not encrypted by default.
+  </p>
+</section>
+<section>
+  <h2>Third-Party Services</h2>
+  <p>
+  Sileno uses Google Play for distribution and in-app purchases. Google Play
+  may collect usage and diagnostic data independently, as described in
+  <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.
+  </p>
+</section>
+<section>
+  <h2>Children's Privacy</h2>
+  <p>
+  Sileno is not directed toward children under the age of 13, or under 16
+  where required by applicable local law (including the GDPR).
+  </p>
+</section>
+<section>
+  <h2>Changes to This Policy</h2>
+  <p>
+  This Privacy Policy may be updated from time to time.
+  Updated versions will be published on this page with a revised date.
+  </p>
+</section>
+<section>
+  <h2>Contact</h2>
+  <p>
+  If you have questions about this Privacy Policy, please contact:
+  </p>
+  <p>
+  mihaicu888@gmail.com
+  </p>
+</section>
+<footer>
+  © 2026 Sileno
+</footer>
+</body>
+</html>
